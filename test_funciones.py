@@ -1,5 +1,6 @@
 import unittest
 
+
 class TestMaximaNota(unittest.TestCase):
 
     def test_maxima_nota_vacia(self):
@@ -18,4 +19,3 @@ class TestMaximaNota(unittest.TestCase):
 
 if __name__ == '__main__':
     unittest.main()
-
