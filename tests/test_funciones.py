@@ -1,4 +1,4 @@
-from src/.funciones import promedio_notas
+from src.funciones import promedio_notas
 
 def test_promedio():
     notas = [3, 4, 5]
