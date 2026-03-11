@@ -1,0 +1,26 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribuciones / empaquetados
+build/
+dist/
+*.egg-info/
+
+# Archivos de entorno virtual
+venv/
+env/
+.venv/
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
+
+# Archivos de pytest
+.cache/
+
+# Archivos de editor
+.vscode/
+*.swp
+*.swo
